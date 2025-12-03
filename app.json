@@ -21,7 +21,7 @@
       },
       "config": {
         "googleMaps": {
-          "apiKey": "AIzaSyCpVUoB1smTyFY3idyTmTM0dNpt7XFfZGY"
+          "apiKey": "your-key"
         }
       },
       "edgeToEdgeEnabled": true,
